@@ -20,6 +20,9 @@ This repository is dedicated to all AI materials and investigations.
 |--- | --- |--- |
 |Fundamentals of AI | **AI_Basic.md** |  [**AI_Basic**](https://github.com/skowragn/AI-Materials-and-PoCs/blob/main/AI_Architecture/AI_Basic.md)|
 |Aurora Agentic AI | **Aurora_Agentic_AI.md** | [**Aurora_Agentic_AI**](https://github.com/skowragn/AI-Materials-and-PoCs/blob/main/AI_Architecture/Aurora_Agentic_AI.md) |
+|Multi Agents Architecture | **Multi_Agents_Architecture.md** | [**Multi_Agents_Architecture**]([https://github.com/skowragn/AI-Materials-and-PoCs/blob/main/AI_Architecture/Aurora_Agentic_AI.md](https://github.com/skowragn/AI-Materials-and-PoCs/blob/main/AI_Architecture/Multi_Agents_Architecture.md)) |
+|RAG Architecture | **.md** | |
+
 
 
 ## AI PoC - implementation
